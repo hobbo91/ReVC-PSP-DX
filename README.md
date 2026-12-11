@@ -4,7 +4,7 @@
 
 Highly optimised port of the reVC game code with its own PSP renderer, and a graphical converter that turns your original PC copy of the game into PSP data. **No game files or assets are included**.
 
-If you've tried other ports of this game on the original PSP and wasn't too impressed, I'd recommend giving this one a try :) 
+If you've tried other ports of this game on the original PSP and weren't too impressed, I'd recommend giving this one a try :) 
 
 [Download the latest release](../../releases/latest)
 
@@ -15,7 +15,7 @@ If you've tried other ports of this game on the original PSP and wasn't too impr
 * **Runs on every PSP**: 1000, 2000, 3000 and Go/Street
 * Insane levels of optimisation mean the game will run at 30fps most of the time, even higher on overclocked hardware (including PSP-1000) and with reasonable frame pacing. 
 * By default targets PS2 levels of draw distance, detail and world density (on PSP-2000+)
-* **Graphics presets** for PSP-1000 and PSP-2000/3000 (or set your own). Note: For PSP-2000/3000/Go/Steet be sure to **enable "Use Extra Memory" if using ARK** as the game utilises the full 64MB RAM and enables the 4MB EDRAM. The presets aim for a balance of frame rate and world density... GTA is less fun when there's no people or traffic, reducing vehicle/ped density in Graphics Settings will speed things up considerably. 
+* **Graphics presets** for PSP-1000 and PSP-2000/3000 (or set your own). Note: For PSP-2000/3000/Go/Street be sure to **enable "Use Extra Memory" if using ARK** as the game utilises the full 64MB RAM and enables the 4MB EDRAM. The presets aim for a balance of frame rate and world density... GTA is less fun when there's no people or traffic, reducing vehicle/ped density in Graphics Settings will speed things up considerably. 
 * **Simple graphical convertor tool** supports both folder and ISO format - also very flexible on which release of the original game you have (e.g. 2 disk / single DVD ISO, repack, retail installer.etc).
 * **Stories-style** control layouts, plus an optional Stories HUD and scaling: Change this in Display Settings
 * GTA 6 style **GPS** to route to your waypoint, the next mission or just spawn there from the **Cheats menu**
@@ -32,7 +32,7 @@ You need a PSP with custom firmware, [Faster Ark](https://github.com/PSP-Arkfive
 1. Download the ReVC-PSP-DX converter tool for Mac or Windows from the release.
 2. Open it and point it at your copy of the game.
 3. The app downloads the latest game from this Github repo. 
-4. Save it as an ISO image or a folder you can copy to `PSP/GAMES` 
+4. Save it as an ISO image or a folder you can copy to `PSP/GAME` 
 
 On a PSP-2000 or later, turn on **extended memory** in ARK's settings (auto is fine for folder, must be `MAX` for ISO), otherwise the game runs in its PSP-1000 profile - You can see the running profile in Graphics Settings. 
 
