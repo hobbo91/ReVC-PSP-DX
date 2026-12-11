@@ -45,6 +45,17 @@ As in the PSP Stories games. Options > Controls has a second layout, you can als
 | **L + R + Select** | in-game Cheats menu |
 | Hold **L + R + Start** | (Debug) Frame rate overlay (press again for more debug output) |
 
+## Thanks for playing! 
+
+I've put a **significant** amount of time into this project, and hope to make "the impossible port" something you would actually want to play and not just feel like a tech demo. All I ask for in return is tell your friends / share it online :) 
+
+If you **really** liked it, and want to support more work like this, then you can [Buy me a coffee](https://buymeacoffee.com/hobbo91).
+
+## Did you use AI to make this? 
+
+It's a given that almost any software, let alone that made for the PSP in 2026 has been assisted by the use of AI tooling in one form or another. In this case, I used Claude Opus 5.5 to assist. 
+
+With that being said, this isn't just prompt driven vibe-coded AI slop. Part of my IRL job involves C/Rust/Go/Python programming, without the use of AI tooling a port such as this one on a console released more than 20 years ago would probably never exist.  
 
 ## Credits
 
