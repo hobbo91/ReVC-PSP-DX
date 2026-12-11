@@ -13,7 +13,7 @@ If you've tried other ports of this game on the original PSP and wasn't too impr
 ## What it does
 
 * **Runs on every PSP**: 1000, 2000, 3000 and Go/Street
-* Insane levels of optimisation mean the game will run at 30fps most of the time, potentially even higher on overclocked hardware (including PSP-1000). You can increase the frame limiter in Graphics Settings.
+* Insane levels of optimisation mean the game will run at 30fps most of the time, potentially even higher on overclocked hardware (including PSP-1000) and with reasonable frame pacing. You can set the frame limiter in Graphics Settings.
 * Targets PS2 levels of draw distance, detail and world density. 
 * **Graphics presets** for PSP-2000+ and PSP-1000 (or set your own). Note: For PSP-2000/3000/Go/Steet be sure to **enable "Use Extra Memory" if using ARK** as the game utilises the full 64MB RAM and enables the 4MB EDRAM. The presets aim for a balance of frame rate and density... GTA is less fun when there's no people or traffic, reducing vehicle/ped density in Graphics Settings will speed things up considerably. 
 * Easy to use convertor tool supports both folder and ISO format - also flexible on which release of the original game you have (e.g. 2 disk / single DVD ISO.etc).
