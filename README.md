@@ -36,7 +36,7 @@ You need a PSP with custom firmware, [Faster Ark](https://github.com/PSP-Arkfive
 
 On a PSP-2000 or later, turn on **extended memory** in ARK's settings (auto is fine for folder, must be `MAX` for ISO), otherwise the game runs in its PSP-1000 profile - You can see the running profile in Graphics Settings. 
 
-**Note:** For optimal results, **an overclock is strongly recommended**. You will also need a high quality memory stick, like a modern SanDisk MicroSD with adaptor. Use the [Overclocl Stress Test](https://github.com/PSP-Arkfive/FasterARK) tool which ships with Ark5 to find a stable clock speed. 
+**Note:** For optimal results, **an overclock is strongly recommended**. You will also need a high quality memory stick, like a modern SanDisk MicroSD with adaptor. Use the [Overclock Stress Test](https://github.com/PSP-Arkfive/FasterARK) tool which ships with Ark5 to find a stable clock speed. 
 
 ## Controls
 
