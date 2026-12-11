@@ -13,7 +13,7 @@ If you've tried other ports of this game on the original PSP and wasn't too impr
 ## What it does
 
 * **Runs on every PSP**: 1000, 2000, 3000 and Go/Street
-* Insane levels of optimisation mean the game will easily run at 30fps, even higher on overclocked hardware (including PSP-1000). You can increase the frame limiter in Graphics Settings.  
+* Insane levels of optimisation mean the game will easily run at 30fps most of the time, even higher on overclocked hardware (including PSP-1000). You can increase the frame limiter in Graphics Settings.  
 * Targets PS2 levels of draw distance, detail and world density
 * **Graphics presets** for PSP-2000+ and PSP-1000 (or set your own). Note: For PSP-2000/3000/Go/Steet be sure to **enable "Use Extra Memory" if using ARK** as the game utilises the full 64MB RAM and enables the 4MB EDRAM.   
 * Easy to use convertor tool supports both folder and ISO format - also flexible on which release of the original game you have (e.g. 2 disk / single DVD ISO.etc).
@@ -27,13 +27,16 @@ If you've tried other ports of this game on the original PSP and wasn't too impr
 
 ## Install
 
-You need a PSP with custom firmware, [Faster Ark](https://github.com/PSP-Arkfive/FasterARK/) recommended, and a PC copy of Vice City: the installed game, the CDs or DVD, or images of them.
+You need a PSP with custom firmware, [Faster Ark](https://github.com/PSP-Arkfive/FasterARK/) recommended, and a PC copy of Vice City: the installed game, the CDs or DVD, or images of them - the convertor tool is pretty flexible. 
 
-1. Download the converter app for Mac or Windows from the release.
+1. Download the ReVC-PSP-DX converter tool for Mac or Windows from the release.
 2. Open it and point it at your copy of the game.
-3. Pick your memory stick, or save as ISO format. The app downloads the latest game from Github and writes everything.
+3. The app downloads the latest game from this Github repo. 
+4. Save it as an ISO image or a folder you can copy to `PSP/GAMES` 
 
-On a PSP-2000 or later, turn on **extended memory** in ARK's settings, or the game runs in its PSP-1000 profile mode.
+On a PSP-2000 or later, turn on **extended memory** in ARK's settings (auto is fine), otherwise the game runs in its PSP-1000 profile - You can see the running profile in Graphics Settings. 
+
+**Note:** For optimal results, an overclock is recommended. You will also need a high quality memory stick, like a modern SanDisk MicroSD with adaptor. Use the [Overclocl Stress Test](https://github.com/PSP-Arkfive/FasterARK) tool which ships with Ark5 to find a stable clock speed. 
 
 ## Controls
 
@@ -45,9 +48,17 @@ As in the PSP Stories games. Options > Controls has a second layout, you can als
 | **L + R + Select** | in-game Cheats menu |
 | Hold **L + R + Start** | (Debug) Frame rate overlay (press again for more debug output) |
 
+# PSP-1000
+
+This took *a lot* of work to get running on PSP-1000, whilst you could argue the original PS2 only had 32MB memory, it did also have an extra 4MB of dedicated VRAM and a **much, much** faster bus speed. Most of the bottleneck in getting a game like this running on the PSP is the CPU and memory contention, and is probably why the original LCS/VCS games on PSP used a different engine. 
+
+My intention wasn't just to prove it works, but make it something you might actually want to play. With that being said, there are sacrifices made to the draw distance and world density (number of cars, pedestrians) on the PSP-1000. 
+
+The recommended way to run this port is with an Overclocked PSP-2000/3000 with a good quality, fast memory stick. 
+
 ## Thanks for playing! 
 
-I've put a **significant** amount of time into this project, and hope to make "the impossible port" something you would actually want to play and not just feel like a tech demo. All I ask for in return is tell your friends / share it online :) 
+I've put a **huge** amount of time and effort into this project, and hope to make "the impossible port" something you would actually want to play, and not just feel like a tech demo. All I ask for in return is tell your friends / share it online :) 
 
 If you **really** liked it, and want to support more work like this, then you can [Buy me a coffee](https://buymeacoffee.com/hobbo91).
 
