@@ -16,7 +16,7 @@ If you've tried other ports of this game on the original PSP and wasn't too impr
 * Insane levels of optimisation mean the game will run at 30fps most of the time, even higher on overclocked hardware (including PSP-1000) and with reasonable frame pacing. 
 * By default targets PS2 levels of draw distance, detail and world density (on PSP-2000+)
 * **Graphics presets** for PSP-1000 and PSP-2000/3000 (or set your own). Note: For PSP-2000/3000/Go/Steet be sure to **enable "Use Extra Memory" if using ARK** as the game utilises the full 64MB RAM and enables the 4MB EDRAM. The presets aim for a balance of frame rate and world density... GTA is less fun when there's no people or traffic, reducing vehicle/ped density in Graphics Settings will speed things up considerably. 
-* Easy to use graphical convertor tool supports both folder and ISO format - also flexible on which release of the original game you have (e.g. 2 disk / single DVD ISO, retail installer.etc).
+* **Simple graphical convertor tool** supports both folder and ISO format - also very flexible on which release of the original game you have (e.g. 2 disk / single DVD ISO, repack, retail installer.etc).
 * **Stories-style** control layouts, plus an optional Stories HUD and scaling: Change this in Display Settings
 * GTA 6 style **GPS** to route to your waypoint, the next mission or just spawn there from the **Cheats menu**
 * **Comprehensive cheats menu**, with every PC cheat, teleporting and more
