@@ -9,11 +9,11 @@ If you've tried other ports of this game on the original PSP and weren't too imp
 <table>
   <tr>
     <td><img src="screens/pic_0001.png" width="100%" alt="Ocean Drive"></td>
-    <td><img src="screens/pic_0002.png" width="100%" alt="Flying a helicopter"></td>
+    <td><img src="screens/pic_0003.png" width="100%" alt="Cheats menu"></td>
   </tr>
   <tr>
-    <td><img src="screens/pic_0003.png" width="100%" alt="Cheats menu"></td>
     <td><img src="screens/pic_0004.png" width="100%" alt="Graphics setup"></td>
+    <td><img src="screens/pic_0002.png" width="100%" alt="Flying a helicopter"></td>
   </tr>
 </table>
 
