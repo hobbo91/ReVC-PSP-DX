@@ -40,7 +40,7 @@ If you've tried other ports of this game on the original PSP and weren't too imp
 
 You need a PSP with custom firmware, [Faster Ark](https://github.com/PSP-Arkfive/FasterARK/) recommended, and a PC copy of Vice City: the installed game, the CDs or DVD, or images of them - the convertor tool is pretty flexible. 
 
-1. Download the ReVC-PSP-DX converter tool for [Mac](https://github.com/hobbo91/ReVC-PSP-DX/releases/download/v0.9.2/ReVC-PSP-DX-tool-0.9.2-macos.dmg) or [Windows](https://github.com/hobbo91/ReVC-PSP-DX/releases/download/v0.9.2/ReVC-PSP-DX-tool-0.9.2-win-x64.zip) from the release.
+1. Download the ReVC-PSP-DX converter tool for [Mac](https://github.com/hobbo91/ReVC-PSP-DX/releases/download/v0.9.2/ReVC-PSP-DX-tool-0.9.2-macos.dmg) or [Windows](https://github.com/hobbo91/ReVC-PSP-DX/releases/download/v0.9.2/ReVC-PSP-DX-tool-0.9.2-win-x64.zip) from the release.The app is unsigned, you will need to `Open Anyway` in Windows or [allow in macOS](https://support.apple.com/en-us/102445).
 2. Open it and point it at your copy of the game.
 3. The app downloads the latest game from this Github repo. 
 4. Save it as an ISO image or a folder you can copy to `PSP/GAME` 
