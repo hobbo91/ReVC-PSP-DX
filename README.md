@@ -92,3 +92,11 @@ With that being said, this isn't just prompt driven vibe-coded AI slop. Part of 
 The licences that come with the code are in [LICENSES.md](LICENSES.md).
 
 Not affiliated with Rockstar Games or Take-Two Interactive.
+
+## Where's the source code?
+
+Not public for now. It's still a work in progress and changing a lot, and given Rockstar's history with re3 and reVC I'm keeping this deliberately low-key. I may open it up later.
+
+It's built on the reVC game code and librw, both credited above, and their licences come with every release in `LICENSES.txt`. The FFmpeg source the converter tool uses is attached to each release too.
+
+Found a bug? Open an [issue](../../issues). If you can, hold **L + R + Start** for 2 seconds to turn on the overlay (that starts the log), make the problem happen again, then attach `revc.log` from `PSP/SAVEDATA/ReVC-PSP-DX` on your memory stick. If the game froze, attach `hang.txt` from the same folder too.
