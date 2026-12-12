@@ -6,6 +6,17 @@ Highly optimised port of the reVC game code with its own PSP renderer, and a gra
 
 If you've tried other ports of this game on the original PSP and weren't too impressed, I'd recommend giving this one a try :) 
 
+<table>
+  <tr>
+    <td><img src="screens/pic_0001.png" width="100%" alt="Ocean Drive"></td>
+    <td><img src="screens/pic_0002.png" width="100%" alt="Flying a helicopter"></td>
+  </tr>
+  <tr>
+    <td><img src="screens/pic_0003.png" width="100%" alt="Cheats menu"></td>
+    <td><img src="screens/pic_0004.png" width="100%" alt="Graphics setup"></td>
+  </tr>
+</table>
+
 [Download the latest release](../../releases/latest)
 
 ---
