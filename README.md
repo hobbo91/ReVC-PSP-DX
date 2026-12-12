@@ -29,8 +29,9 @@ If you've tried other ports of this game on the original PSP and weren't too imp
 * **Graphics presets** for PSP-1000 and PSP-2000/3000 (or set your own). Note: For PSP-2000/3000/Go/Street be sure to **enable "Use Extra Memory" if using ARK** as the game utilises the full 64MB RAM and enables the 4MB EDRAM. The presets aim for a balance of frame rate and world density... GTA is less fun when there's no people or traffic, reducing vehicle/ped density in Graphics Settings will speed things up considerably. 
 * **Simple graphical convertor tool** supports both folder and ISO format - also very flexible on which release of the original game you have (e.g. 2 disk / single DVD ISO, repack, retail installer.etc).
 * **Stories-style** control layouts, plus an optional Stories HUD and scaling: Change this in Display Settings
+* **Stories look**: the VCS timecycle's colours, with Stories lighting and glow. Pick it with **Atmosphere Preset** in Graphics Settings
 * GTA 6 style **GPS** to route to your waypoint, the next mission or just spawn there from the **Cheats menu**
-* **Comprehensive cheats menu**, with every PC cheat, teleporting and more
+* **Comprehensive cheats menu**, with every PC cheat, teleporting, outfits, snow and more
 * Boots straight into your **latest save**; saves show in the XMB's Saved Data. Hold L+R for a second on boot to go to the Main Menu. 
 * MP3s in `MUSIC/` play as a **radio station**, as per the PC/Xbox releases
 * Built in frame rate counter, enable it in Display Settings
@@ -40,7 +41,7 @@ If you've tried other ports of this game on the original PSP and weren't too imp
 
 You need a PSP with custom firmware, [Faster Ark](https://github.com/PSP-Arkfive/FasterARK/) recommended, and a PC copy of Vice City: the installed game, the CDs or DVD, or images of them - the convertor tool is pretty flexible. 
 
-1. Download the ReVC-PSP-DX converter tool for [Mac](https://github.com/hobbo91/ReVC-PSP-DX/releases/download/v0.9.2/ReVC-PSP-DX-tool-0.9.2-macos.dmg) or [Windows](https://github.com/hobbo91/ReVC-PSP-DX/releases/download/v0.9.2/ReVC-PSP-DX-tool-0.9.2-win-x64.zip) from the release. The app is unsigned, you will need to `Open Anyway` in Windows or [allow in macOS](https://support.apple.com/en-us/102445).
+1. Download the ReVC-PSP-DX converter tool for [Mac](https://github.com/hobbo91/ReVC-PSP-DX/releases/download/v0.9.3/ReVC-PSP-DX-tool-0.9.3-macos.dmg), [Windows](https://github.com/hobbo91/ReVC-PSP-DX/releases/download/v0.9.3/ReVC-PSP-DX-tool-0.9.3-win-x64.zip) or [Linux](https://github.com/hobbo91/ReVC-PSP-DX/releases/download/v0.9.3/ReVC-PSP-DX-tool-0.9.3-linux-x86_64.AppImage) from the release. The app is unsigned, you will need to `Open Anyway` in Windows or [allow in macOS](https://support.apple.com/en-us/102445).
 2. Open it and point it at your copy of the game.
 3. The app downloads the latest game from this Github repo. 
 4. Save it as an ISO image or a folder you can copy to `PSP/GAME` 
@@ -88,6 +89,9 @@ With that being said, this isn't just prompt driven vibe-coded AI slop. Part of 
 * The FFmpeg developers for FFmpeg (LGPL), which the converter app uses for the movies
 * mrxenginner and the reVC contributors for `generic.txd`, `particle.txd` and `ps3btns.txd`
 * HackMan128 for the [Stories HUD mod](https://libertycity.net/files/gta-vice-city/101888-stories-hud-hd-2.0.html)
+* Sal_Leone for the [VCS timecyc](https://libertycity.net/files/gta-vice-city/161647-vcs-timecyc-for-vc.html), the Stories atmosphere
+* aap for [skygfx](https://github.com/aap/skygfx_vc), whose Stories lighting and glow these follow
+* Erorcun for [Snowfall like in Liberty City Stories](https://libertycity.net/files/gta-3/228858-snowfall-like-in-liberty-city-stories.html), the model for the snow
 
 The licences that come with the code are in [LICENSES.md](LICENSES.md).
 
