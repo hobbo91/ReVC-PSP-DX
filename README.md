@@ -32,6 +32,9 @@ If you've tried other ports of this game on the original PSP and weren't too imp
 * **Stories look**: the VCS timecycle's colours, with Stories lighting and glow. Pick it with **Atmosphere Preset** in Graphics Settings
 * GTA 6 style **GPS** to route to your waypoint, the next mission or just spawn there from the **Cheats menu**
 * **Comprehensive cheats menu**, with every PC cheat, teleporting, outfits, snow and more
+* **Snow** now and then in the weather's own cycle, with the odd snow storm, or a whole **Winter** of snow, fog and storms: Display Settings > Weather Profile
+* **Save anywhere** from the pause menu's Game page, and **Auto Save** after each mission. Saves load on the PC too
+* **Player skins**: copy PC skins (BMP files) into the game folder's `skins` folder and pick one in Options > Player Setup
 * Boots straight into your **latest save**; saves show in the XMB's Saved Data. Hold L+R for a second on boot to go to the Main Menu. 
 * MP3s in `MUSIC/` play as a **radio station**, as per the PC/Xbox releases
 * Built in frame rate counter, enable it in Display Settings
@@ -41,7 +44,7 @@ If you've tried other ports of this game on the original PSP and weren't too imp
 
 You need a PSP with custom firmware, [Faster Ark](https://github.com/PSP-Arkfive/FasterARK/) recommended, and a PC copy of Vice City: the installed game, the CDs or DVD, or images of them - the convertor tool is pretty flexible. 
 
-1. Download the ReVC-PSP-DX converter tool for [Mac](https://github.com/hobbo91/ReVC-PSP-DX/releases/download/v0.9.3/ReVC-PSP-DX-tool-0.9.3-macos.dmg), [Windows](https://github.com/hobbo91/ReVC-PSP-DX/releases/download/v0.9.3/ReVC-PSP-DX-tool-0.9.3-win-x64.zip) or [Linux](https://github.com/hobbo91/ReVC-PSP-DX/releases/download/v0.9.3/ReVC-PSP-DX-tool-0.9.3-linux-x86_64.AppImage) from the release. The app is unsigned, you will need to `Open Anyway` in Windows or [allow in macOS](https://support.apple.com/en-us/102445).
+1. Download the ReVC-PSP-DX converter tool for [Mac](https://github.com/hobbo91/ReVC-PSP-DX/releases/download/v1.0.0/ReVC-PSP-DX-tool-1.0.0-macos.dmg), [Windows](https://github.com/hobbo91/ReVC-PSP-DX/releases/download/v1.0.0/ReVC-PSP-DX-tool-1.0.0-win-x64.zip) or [Linux](https://github.com/hobbo91/ReVC-PSP-DX/releases/download/v1.0.0/ReVC-PSP-DX-tool-1.0.0-linux-x86_64.AppImage) from the release. The app is unsigned, you will need to `Open Anyway` in Windows or [allow in macOS](https://support.apple.com/en-us/102445). On Linux, make the AppImage executable (`chmod +x`).
 2. Open it and point it at your copy of the game.
 3. The app downloads the latest game from this Github repo. 
 4. Save it as an ISO image or a folder you can copy to `PSP/GAME` 
