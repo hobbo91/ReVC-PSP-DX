@@ -33,7 +33,7 @@ If you've tried other ports of this game on the original PSP and weren't too imp
 * GTA 6 style **GPS** to route to your waypoint, the next mission or just spawn there from the **Cheats menu**
 * **Comprehensive cheats menu**, with every PC cheat, teleporting, outfits, snow and more
 * **Weather Profile** (Display Settings): Normal weather; Normal with Snow, where snow now and then drifts in out of cloudy skies and builds to the odd snow storm; or a whole **Winter** of snow, fog and storms. Missions keep their own weather
-* **Save anywhere** from the pause menu's new Game page, and optional **Auto Save** (off by default) to a slot of its own after every mission passed, so it never overwrites your saves. You load back in at the safehouse you last saved at. **PC saves still work**: copy yours across and carry on, or take a PSP save back to the PC
+* **Save anywhere** from the pause menu's new Game page, and **Auto Save** (on by default) to a slot of its own after every mission passed, so it never overwrites your saves. You load back in at the safehouse you last saved at. **PC saves still work**: copy yours across and carry on, or take a PSP save back to the PC
 * **Car reflections** in the paint's own colour, as on the PS2, with a strength from Off to High, and a **PS2 alpha test** that draws fences, palms and leaves as the PS2 does
 * **Bigger, pin-sharp text** in the menus, map, subtitles and help boxes
 * **Your language**: the port's own menus and messages are in French, German, Italian, Spanish and Russian as well as English
