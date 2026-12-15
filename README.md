@@ -32,12 +32,17 @@ If you've tried other ports of this game on the original PSP and weren't too imp
 * **Stories look**: the VCS timecycle's colours, with Stories lighting and glow. Pick it with **Atmosphere Preset** in Graphics Settings
 * GTA 6 style **GPS** to route to your waypoint, the next mission or just spawn there from the **Cheats menu**
 * **Comprehensive cheats menu**, with every PC cheat, teleporting, outfits, snow and more
-* **Snow** now and then in the weather's own cycle, with the odd snow storm, or a whole **Winter** of snow, fog and storms: Display Settings > Weather Profile
-* **Save anywhere** from the pause menu's Game page, and **Auto Save** after each mission. Saves load on the PC too
+* **Weather Profile** (Display Settings): Normal weather; Normal with Snow, where snow now and then drifts in out of cloudy skies and builds to the odd snow storm; or a whole **Winter** of snow, fog and storms. Missions keep their own weather
+* **Save anywhere** from the pause menu's new Game page, and optional **Auto Save** (off by default) to a slot of its own after every mission passed, so it never overwrites your saves. You load back in at the safehouse you last saved at. **PC saves still work**: copy yours across and carry on, or take a PSP save back to the PC
+* **Car reflections** in the paint's own colour, as on the PS2, with a strength from Off to High, and a **PS2 alpha test** that draws fences, palms and leaves as the PS2 does
+* **Bigger, pin-sharp text** in the menus, map, subtitles and help boxes
+* **Your language**: the port's own menus and messages are in French, German, Italian, Spanish and Russian as well as English
+* New **Sensitivity** slider beside the dead zone, for gentle aiming or a quicker stick
+* New cheats: **Moon jump**, **Moon gravity**, **Super punch**, **Indestructible vehicle** and **Freeze mission timers**
 * **Player skins**: copy PC skins (BMP files) into the game folder's `skins` folder and pick one in Options > Player Setup
 * Boots straight into your **latest save**; saves show in the XMB's Saved Data. Hold L+R for a second on boot to go to the Main Menu. 
 * MP3s in `MUSIC/` play as a **radio station**, as per the PC/Xbox releases
-* Built in frame rate counter, enable it in Display Settings
+* **Frame limiter** at 20, 30, 40 or 50 fps, or off, with a built-in frame rate counter (Graphics and Display Settings)
 * Plays from a **memory stick folder or an ISO**
 
 ## Install
@@ -55,7 +60,7 @@ On a PSP-2000 or later, turn on **extended memory** in ARK's settings (auto is f
 
 ## Controls
 
-As in the PSP Stories games. Options > Controls has a second layout, you can also switch movement to the d-pad / set the analog dead zone.
+As in the PSP Stories games. Options > Controls has a second layout, you can also switch movement to the d-pad, and set the analog dead zone and sensitivity.
 
 | Buttons | Does |
 |---|---|
