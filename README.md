@@ -82,7 +82,7 @@ The recommended way to run this port is with an Overclocked PSP-2000/3000 with a
 
 I've put a **huge** amount of time and effort into these projects, and hope to make "the impossible port" something you would actually want to play, and less like a vibe coded tech demo. All I ask for in return is tell your friends / share it online :) 
 
-If you **really** liked it, and want to support more work like this, then  please feel free to [Donate](paypal.me/hobbo91) or [Buy me a coffee](https://buymeacoffee.com/hobbo91).
+If you **really** liked it, and want to support more work like this, then  please feel free to [Donate](https://paypal.me/hobbo91) or [Buy me a coffee](https://buymeacoffee.com/hobbo91).
 
 ## Did you use AI to make this? 
 
