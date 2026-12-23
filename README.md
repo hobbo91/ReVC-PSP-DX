@@ -26,12 +26,16 @@ If you've tried other ports of this game on the original PSP and weren't too imp
 * **Runs on every PSP**: 1000, 2000, 3000 and Go/Street
 * Insane levels of optimisation mean the game will run at 30fps most of the time, even higher on overclocked hardware (including PSP-1000) and with reasonable frame pacing. 
 * **1.1 is faster again**: the game misses the PSP's processor cache 13 to 19% less often for its code and 16 to 20% less for its data than 1.0.0, with nearly half a megabyte more free memory on a PSP-1000
+* **1.2 starts faster**: about a fifth quicker from starting the game to playing
 * By default targets PS2 levels of draw distance, detail and world density (on PSP-2000+)
 * **Graphics presets** for PSP-1000 and PSP-2000/3000 (or set your own). Note: For PSP-2000/3000/Go/Street be sure to **enable "Use Extra Memory" if using ARK** as the game utilises the full 64MB RAM and enables the 4MB EDRAM. The presets aim for a balance of frame rate and world density... GTA is less fun when there's no people or traffic, reducing vehicle/ped density in Graphics Settings will speed things up considerably. 
 * **Simple graphical convertor tool** supports both folder and ISO format - also very flexible on which release of the original game you have (e.g. 2 disk / single DVD ISO, repack, retail installer.etc).
 * **Stories-style** control layouts, plus an optional Stories HUD and scaling: Change this in Display Settings
 * **Stories-style free camera** on foot: L + stick swings the camera round Tommy, with **fine aim** in scopes, and an optional **free camera in cars** (Options > Controls)
 * **Stories look**: the VCS timecycle's colours, with Stories lighting and glow. Pick it with **Atmosphere Preset** in Graphics Settings
+* **Camera Control** (Display Settings): **Height** and **Distance** for the camera on foot and in vehicles
+* **Show wanted level** (Display Settings): always, or only once the police are after you
+* **Pause map** shows the name of the place under the crosshair
 * GTA 6 style **GPS** to route to your waypoint, the next mission or just spawn there from the **Cheats menu**
 * **Comprehensive cheats menu**, with every PC cheat, teleporting, outfits, snow and more, opened with L + R + Select, or L + R + Start if you pick it in Options > Controls
 * **Weather Profile** (Display Settings): Normal weather; Normal with Snow, where snow now and then drifts in out of cloudy skies and builds to the odd snow storm; or a whole **Winter** of snow, fog and storms. Missions keep their own weather
@@ -51,7 +55,7 @@ If you've tried other ports of this game on the original PSP and weren't too imp
 
 You need a PSP with custom firmware, [Faster Ark](https://github.com/PSP-Arkfive/FasterARK/) recommended, and a PC copy of Vice City: the installed game, the CDs or DVD, or images of them - the convertor tool is pretty flexible. 
 
-1. Download the ReVC-PSP-DX converter tool for [Mac](https://github.com/hobbo91/ReVC-PSP-DX/releases/download/v1.1.1/ReVC-PSP-DX-tool-1.1.1-macos.dmg), [Windows](https://github.com/hobbo91/ReVC-PSP-DX/releases/download/v1.1.1/ReVC-PSP-DX-tool-1.1.1-win-x64.zip) or [Linux](https://github.com/hobbo91/ReVC-PSP-DX/releases/download/v1.1.1/ReVC-PSP-DX-tool-1.1.1-linux-x86_64.AppImage) from the release. The app is unsigned, you will need to `Open Anyway` in Windows or [allow in macOS](https://support.apple.com/en-us/102445). On Linux, make the AppImage executable (`chmod +x`).
+1. Download the ReVC-PSP-DX converter tool for [Mac](https://github.com/hobbo91/ReVC-PSP-DX/releases/download/v1.2.0/ReVC-PSP-DX-tool-1.2.0-macos.dmg), [Windows](https://github.com/hobbo91/ReVC-PSP-DX/releases/download/v1.2.0/ReVC-PSP-DX-tool-1.2.0-win-x64.zip) or [Linux](https://github.com/hobbo91/ReVC-PSP-DX/releases/download/v1.2.0/ReVC-PSP-DX-tool-1.2.0-linux-x86_64.AppImage) from the release. The app is unsigned, you will need to `Open Anyway` in Windows or [allow in macOS](https://support.apple.com/en-us/102445). On Linux, make the AppImage executable (`chmod +x`).
 2. Open it and point it at your copy of the game.
 3. The app downloads the latest game from this Github repo. 
 4. Save it as an ISO image or a folder you can copy to `PSP/GAME` 
@@ -96,7 +100,6 @@ With that being said, this isn't just prompt driven vibe-coded AI slop. Part of 
 * aap for [librw](https://github.com/aap/librw) (MIT)
 * Arseny Kapoulkine for [meshoptimizer](https://github.com/zeux/meshoptimizer) (MIT)
 * The [pspdev](https://github.com/pspdev) project for the toolchain and SDK
-* The FFmpeg developers for FFmpeg (LGPL), which the converter app uses for the movies
 * mrxenginner and the reVC contributors for `generic.txd`, `particle.txd` and `ps3btns.txd`
 * HackMan128 for the [Stories HUD mod](https://libertycity.net/files/gta-vice-city/101888-stories-hud-hd-2.0.html)
 * Sal_Leone for the [VCS timecyc](https://libertycity.net/files/gta-vice-city/161647-vcs-timecyc-for-vc.html), the Stories atmosphere
@@ -111,6 +114,6 @@ Not affiliated with Rockstar Games or Take-Two Interactive.
 
 Not public for now. It's still a work in progress and changing a lot, and given Rockstar's history with re3 and reVC I'm keeping this deliberately low-key. I may open it up later.
 
-It's built on the reVC game code and librw, both credited above, and their licences come with every release in `LICENSES.txt`. The FFmpeg source the converter tool uses is attached to each release too.
+It's built on the reVC game code and librw, both credited above, and their licences come with every release in `LICENSES.txt`.
 
-Found a bug? Open an [issue](../../issues). If you can, hold **L + R + Start** for 2 seconds to turn on the overlay (that starts the log), make the problem happen again, then attach `revc.log` from `PSP/SAVEDATA/ReVC-PSP-DX` on your memory stick. If the game froze, attach `hang.txt` from the same folder too.
+Found a bug? Open an [issue](../../issues). If you can, hold **L + R + Start** for 2 seconds, twice, to turn on the debug view (the second hold starts the log), make the problem happen again, then attach `revc.log` from `PSP/SAVEDATA/ReVC-PSP-DX` on your memory stick. If the game froze, attach `hang.txt` from the same folder too.
