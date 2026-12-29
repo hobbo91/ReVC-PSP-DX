@@ -113,4 +113,4 @@ SOFTWARE.
 
 ## The converter app
 
-The converter app carries its own `THIRD-PARTY-NOTICES.txt`, with the licences of everything built into it. It runs FFmpeg, under the LGPL; the FFmpeg source it was built from is attached to each release.
+The converter app carries its own `THIRD-PARTY-NOTICES.txt`, with the licences of everything built into it.
